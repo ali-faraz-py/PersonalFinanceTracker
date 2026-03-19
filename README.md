@@ -6,7 +6,7 @@ A sleek, modern desktop application built with **Python** and **PyQt5** to help 
 
 ## 📺 Demo Video
 Click the link below to see the application in action:
-👉 **[Watch the Finance Tracker Demo](PersonalFinanceTracker\assets\PersonalFinanceTracker.gif)**
+👉 **[Watch the Finance Tracker Demo](assets/PersonalFinanceTracker.gif)**
 
 ---
 
