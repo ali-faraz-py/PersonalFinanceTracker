@@ -51,6 +51,7 @@ PersonalFinanceTracker/
 ├── requirements.txt           # Project dependencies
 ├── README.md                  # Project documentation
 └── assets/                    # App demo GIF
+```
 
 ### 🛠️ Built With
 
@@ -61,6 +62,7 @@ NumPy - For efficient data handling and mathematical operations.
 Matplotlib - For generating financial data visualizations.
 
 Custom QSS - For the professional "Modern Slate" theme.
+
 
 ### 👤 Author
 
